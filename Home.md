@@ -1,9 +1,9 @@
 # Sound Drivers
+<img src="https://github.com/batFINGER/sound-bake-drivers/wiki/images/anim.gif"  height="200" >
 **Blender Addon**
 
 Drive animation with sound.
 
-<img src="https://github.com/batFINGER/sound-bake-drivers/wiki/images/anim.gif" align="left" height="300" >
 
 **Install the Addon**
 
