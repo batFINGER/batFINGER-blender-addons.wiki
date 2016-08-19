@@ -2,7 +2,7 @@
 [Install]
 [Driver Manager](Driver-Manager)
 
-[Sound Manager](sd)
+[Sound Manager](sound_drivers/sd)
 [Adding a Speaker]
 [Baking a Sound]
 <a href="http://blender.stackexchange.com/users/15543/batfinger">
