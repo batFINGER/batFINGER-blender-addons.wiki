@@ -1,6 +1,8 @@
 *Contents*
 [Install]
 [Driver Manager](Driver-Manager)
+
+[Sound Manager](Sound-Drivers/Driver-Manager)
 [Adding a Speaker]
 [Baking a Sound]
 <<GlobalTOC()>>
