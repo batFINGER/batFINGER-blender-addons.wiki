@@ -29,3 +29,6 @@ _Default Cylinder, array modifier with count driven by channel 0 of AA bake._
 
 
 <a href="https://github.com/batFINGER/sound-bake-drivers/wiki/images/midi2.png"><img src="https://github.com/batFINGER/sound-bake-drivers/wiki/images/midi2.png" height="200" ></a> 
+
+
+[[include:driver-manager]]
