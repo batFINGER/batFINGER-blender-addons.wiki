@@ -1,6 +1,13 @@
 *Contents*
-
-[Install]
+{% if page.url == "/Home" %}
+   something home
+{% else %}
+   other thing else
+{% endif %}
+{% comment %} 
+    These commments will not include inside the source.
+{% endcomment %}
+[Install.]
 [Driver Manager]
 [Adding a Speaker]
 [Baking a Sound]

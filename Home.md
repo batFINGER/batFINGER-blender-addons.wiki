@@ -5,7 +5,7 @@
 
 ---
 
-**Install the Addon**
+**Install the Addon.**
 
 Open the zip file from github in your favourite archive program.  Move the `sound_drivers` folder into your blender  "scripts/addons/folder"
 <a href="https://github.com/batFINGER/sound-bake-drivers/wiki/images/install_addon.png"><img src="https://github.com/batFINGER/sound-bake-drivers/wiki/images/install_addon.png" height="200" ></a>
