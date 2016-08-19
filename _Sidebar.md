@@ -1,14 +1,6 @@
 *Contents*
-{% if page.url == "/Home" %}
-   something home
-{% else %}
-   other thing else
-{% endif %}
-{% comment %} 
-    These commments will not include inside the source.
-{% endcomment %}
-[Install.]
-[Driver Manager]
+[Install]
+[Driver Manager](Driver-Manager)
 [Adding a Speaker]
 [Baking a Sound]
 <a href="http://blender.stackexchange.com/users/15543/batfinger">
