@@ -1,4 +1,4 @@
-*Contents*
+*Sound Drivers*
 [Install]
 [Driver Manager](Driver-Manager)
 [Adding a Speaker]
