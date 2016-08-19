@@ -2,7 +2,7 @@
 [Install]
 [Driver Manager](Driver-Manager)
 
-[Sound Manager](Sound_Drivers/Sound_Drivers)
+[Sound Manager](Sound_Drivers/sound_drivers)
 [Adding a Speaker]
 [Baking a Sound]
 <<GlobalTOC()>>
